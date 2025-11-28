@@ -1,6 +1,8 @@
-export const FeedbackOptions = ({goodCounter , neutralCounter , badCounter}) => {
+import './feedbackOptions.css';
+
+export const FeedbackOptions = ({ goodCounter, neutralCounter, badCounter }) => {
     return ( 
-            <ul>
+            <ul className='list'>
       <li>
         <button type="button" onClick={goodCounter}>Good</button>
       </li>
